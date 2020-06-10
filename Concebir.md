@@ -15,7 +15,7 @@
 ### ° Administradores (Creadores del sitio) 
 ### ° Moderador (Encargado de actualizar constantemente la información de a web) 
 
-## - visión de el producto 
+## - Visión de el producto 
 ### Es un Servicio para la comunidad que tiene un problema con el orden en las matrículas, se llama (Núcleo Informativo) y es una plataforma web que permite tener un mejor manejo de horarios y y de atención para los usuarios. A diferencia de causar caos y desorden nuestro producto le ahorrara tiempo y esfuerzo a la comunidad en el momento de matrículas a los estudiantes.
 
 ## - Validación de al menos 5 usuarios 
