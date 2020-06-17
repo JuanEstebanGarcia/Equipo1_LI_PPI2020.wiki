@@ -1,4 +1,4 @@
-# Nucleo Informativo
+# Nuestro Nucleo
 ## - Diagrama de espina de pescado 
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/82289957_913504889115746_6879465359875029847_n.png?_nc_cat=101&_nc_sid=b96e70&_nc_oc=AQm9Scyl4MI92fOVvKWoXq_tZywqRHTWF5PfHViJGwzGWn6NVYLEfIc1T0QYrRVPJdQ&_nc_ht=scontent.feoh1-1.fna&oh=6611ec1309b422dd142d13d068add0c7&oe=5F0DCC9A)
 
