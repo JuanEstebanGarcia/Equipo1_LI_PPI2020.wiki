@@ -1,6 +1,6 @@
 # Nucleo Informativo
 ## - Diagrama de espina de pescado 
-![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/103105947_277095110108241_3793103518409538849_n.png?_nc_cat=105&_nc_sid=b96e70&_nc_eui2=AeHQXIi_H18zixTDpfwvLvldoiwlqy6oYTeiLCWrLqhhN34nqwk92B5CRZe_7WHNOHgkAo3NqZVJAhpbDXkfycXg&_nc_oc=AQmdxqYlGrlYdB8qefpqGFdgP34zDXZLACiw2mxGdMzG8-aCV1IHUbHkq5YOtZcHWQI&_nc_ht=scontent.feoh1-1.fna&oh=1d89c215880dfd95fe30dbbba0426d41&oe=5F068CA1)
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/82289957_913504889115746_6879465359875029847_n.png?_nc_cat=101&_nc_sid=b96e70&_nc_oc=AQm9Scyl4MI92fOVvKWoXq_tZywqRHTWF5PfHViJGwzGWn6NVYLEfIc1T0QYrRVPJdQ&_nc_ht=scontent.feoh1-1.fna&oh=6611ec1309b422dd142d13d068add0c7&oe=5F0DCC9A)
 
 ## - Declaración de de la situación de el problema  
 
