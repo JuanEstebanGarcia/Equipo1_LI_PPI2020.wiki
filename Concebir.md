@@ -8,12 +8,13 @@
 
 ## - Identificación de los interesados 
  
-### ° Usuarios (Padres de familia, usuarios de la i.E) 
-### ° Administradores (Creadores del sitio) 
-### ° Moderador (Encargado de actualizar constantemente la información de a web) 
+### ° La institución educativa la independencia 
+### ° Padres de familia 
+### ° Estudiantes
 
 ## - Visión de el producto 
 ### Es un Servicio para la comunidad que tiene un problema con el orden en las matrículas, se llama (Núcleo Informativo) y es una plataforma web que permite tener un mejor manejo de horarios y y de atención para los usuarios. A diferencia de causar caos y desorden nuestro producto le ahorrara tiempo y esfuerzo a la comunidad en el momento de matrículas a los estudiantes.
+  ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/104224821_565831790721281_3595521672544891456_n.png?_nc_cat=109&_nc_sid=b96e70&_nc_oc=AQnjJxgVB1vJ9TJ1JYgss1LDi0PkbhGlNxA3d-W_5nFSZwEcejoWyfqLbUWX4PkJv8s&_nc_ht=scontent.feoh1-1.fna&oh=6fa8274715577446179f87c347f22ae3&oe=5F11C748)
 
 ## - Validación de al menos 5 usuarios 
  ### Esta en proceso 
