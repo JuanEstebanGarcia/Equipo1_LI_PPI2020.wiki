@@ -1,7 +1,6 @@
 # Nuestro Nucleo
 ## - Diagrama de espina de pescado 
- ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/106578444_276411040108756_7109965801667673052_n.png?_nc_cat=110&_nc_sid=b96e70&_nc_eui2=AeHl1yEuRUlGRTZuRiaXh9k_dB89oHZEdFp0Hz2gdkR0WgEeq47x9PtVsFE1n1FfpZgJq6q9OqCebzhHESCEaCPz&_nc_oc=AQnu28z-2YxfzQ1_471M4G6b5xDFjVj_dQgfb_7FQx3J2AZCWqVbT-wGH5nDyHhxDy0&_nc_ht=scontent.feoh1-1.fna&oh=887d02179dd30cdc934af3229c8dfebf&oe=5F206196)
-## - Declaración de de la situación de el problema  
+https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/107390532_2727224087513891_8337079391526217848_n.png?_nc_cat=111&_nc_sid=b96e70&_nc_eui2=AeFGWCTfZOWU0K1qzjnhfwEDPSOdjTTlJyE9I52NNOUnIU8aqqVJTalRGQIij_0Oyb8PYvB9oueBS9nao6FrZQ7A&_nc_oc=AQl5AyzsF-Fi9dhvDD8MTYlduW0V0JgEh03KFVMxSfnS-S9WkRI6OS7Nc4Emr53PnQM&_nc_ht=scontent.feoh1-1.fna&oh=bfd3e544cad606a5cbf9a27cb79e1642&oe=5F2BF55D
 
 ### El mal manejo de las filas de las matrículas en la institución ha aumentado constantemente causando disturbios y muchas veces los padres de familia pierden su turno por la cantidad de gente. Esto se debe gracias a la falta de documentación, de los horarios de atención y muchas veces por el sistema. Y por lo tanto hay una necesidad de ayudar a nuestra institución.
 
