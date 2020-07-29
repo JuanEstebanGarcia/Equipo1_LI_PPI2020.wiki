@@ -4,14 +4,14 @@
 
  # Historias de Usuario y Criterios de Aceptación 
 
- ##   Historias de usuario 
+ ##  * Historias de usuario 
 ### -Como usuario quiero ver los cupos disponibles para saber a qué institución debo ir a matricularme.
 ### -Como usuario deseo ver los horarios de las instituciones para saber a qué horas o cuando puedo ir. 
 ### -Como usuario necesito saber cual es el papeleo solicitado por cada institución para llevar todo completo. 
 ### -Como usuario registrado, quiero ser identificado como usuario legitimo para evitar ser suplantado.  
 ### -Como visitante quiero que la información sea clara y fácil de comprender para reducir el tiempo de búsqueda. 
 
- ## Criterios de aceptación 
+ ##  * Criterios de aceptación 
 
  ##   1.Si solicitan cupos de las instituciones 
 ###   – Si hay cupos. 
