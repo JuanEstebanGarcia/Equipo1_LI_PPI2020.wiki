@@ -21,8 +21,8 @@
  ### -Verificar si hay algún colegio que cambio de horarios.
 ### - Comprobar si están atendiendo.
 
-##   3. Si el usuario solicita la documentacion.
- ### -Si este el papeleo requerido por cada institución. 
+##   3. Si el usuario solicita la documentación.
+ ### -Si este la documentación requerida por cada institución. 
 
 ##  4.  Si el usuario o el visitante quieren consultar alguna institución. 
  ### -Verificar que la pagina si sea clara y fácil de entender.
