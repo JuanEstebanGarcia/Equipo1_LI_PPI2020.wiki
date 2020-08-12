@@ -30,3 +30,6 @@
 ### El administrador debera mostrar los cupos disponibles almacenados en la base de datos y segun los criterios que exige la institucion.
  # Mapa historia de usuario 
 ![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/117237724_220995355905063_7738458407160167919_n.png?_nc_cat=106&_nc_sid=b96e70&_nc_eui2=AeEKCf5hcy_IjmDssd34AleYqQQqb0KXfASpBCpvQpd8BPVIJsqp6yVJxWoXCG5klhXoskRb7R9Tsj6WKx2ejp2r&_nc_ohc=1p3i7WA3XR0AX9CQgGS&_nc_ht=scontent.feoh1-1.fna&oh=ffe5be16d5b8934c7f8148f876242ecb&oe=5F553E0F)
+
+## Validacion de usuario cuadrante 2 
+![](https://scontent.feoh1-1.fna.fbcdn.net/v/t1.15752-9/117768518_294779021755463_947468155362480899_n.png?_nc_cat=105&_nc_sid=b96e70&_nc_ohc=VwEOtVlD6ZYAX89Strn&_nc_ht=scontent.feoh1-1.fna&oh=316459d9d1dff99fb2e40091f56a6196&oe=5F5ABD06)
