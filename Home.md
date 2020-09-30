@@ -4,6 +4,4 @@ Con este proyecto buscamos que los padres de familia y las personas encargadas d
 ## 
  
 ### Autores 
-### Juan Esteban García 
-### Robínson Zapata 
 
